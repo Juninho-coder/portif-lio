@@ -1,2 +1,3 @@
 # portif-lio
-Meu portifólio com meus projetos
+**My portfolio with my projects*
+https://portifoliodj.netlify.app
